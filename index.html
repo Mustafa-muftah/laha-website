@@ -17,16 +17,16 @@
 {"@context":"https://schema.org","@type":"MedicalClinic","name":"لها كلينك - د. أمنية إيهاب","alternateName":"LAHA Derma Clinic","medicalSpecialty":"Dermatology","telephone":["+201050525354","0842111124"],"address":{"@type":"PostalAddress","streetAddress":"المسلة، برج سيتي تاور 1، خلف مصر للتأمين، الدور الثالث أعلى Lorando","addressLocality":"الفيوم","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":29.3127027,"longitude":30.8511356},"openingHours":"Su-Th 15:00-22:00","sameAs":["https://www.facebook.com/LahaDermaClinic/","https://www.instagram.com/dr.omniaclinic/","https://www.tiktok.com/@dr.omniaclinic"]}
 </script>
 <style>
-@font-face{font-family:Cairo;src:url(fonts/cairo-arabic-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:Cairo;src:url(fonts/cairo-latin-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D}
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-arabic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D}
 :root{color-scheme:light;--deep:#0b4540;--teal:#0f5b55;--mid:#147870;--soft:#e8f3f1;--line:#c4e0dc;--gold:#fed86f;--amber:#f5ae44;--pale:#fff8e4;--ink:#0f2b27;--mute:#48625d}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.75 Cairo,Tahoma,sans-serif;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.85 Alexandria,Tahoma,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
 h1,h2,h3{text-wrap:balance}
-h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.3;color:var(--teal)}
+h2{font-size:clamp(26px,3.2vw,38px);font-weight:700;line-height:1.4;color:var(--teal)}
 a{color:inherit}
 svg{width:1.35em;height:1.35em;flex:none;fill:currentColor}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
@@ -38,29 +38,31 @@ svg{width:1.35em;height:1.35em;flex:none;fill:currentColor}
 .ghost{border:1.5px solid #ffffff80;color:#fff}.ghost:hover{background:#ffffff1f}
 .ltr{direction:ltr;unicode-bidi:isolate}
 
-header{position:sticky;top:0;z-index:9;background:var(--teal);color:#fff}
+header{position:sticky;top:0;z-index:9;color:#fff;transition:background .25s}header.on{background:var(--teal)}
 header .in{display:flex;align-items:center;gap:28px;min-height:78px}
-.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;text-decoration:none;margin-inline-end:auto}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;text-decoration:none;margin-inline-end:auto}
 .logo img{height:60px;width:auto}
 nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:600;padding-block:10px}nav a:hover{color:var(--gold)}
 header .btn{min-height:44px;padding-inline:18px}
 
-.hero{position:relative;color:#fff;background:linear-gradient(260deg,var(--teal) 22%,var(--mid) 44%,#4a816c 60%,#9f9862 78%,var(--amber) 98%);overflow:hidden}
-.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,48px);align-items:center}
-.hero .txt{padding-block:clamp(40px,5vw,72px);position:relative;z-index:2}
-.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:900;line-height:1.28}
-.hero p{font-size:clamp(17px,1.6vw,20px);margin-top:18px;max-width:42ch}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.when{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:30px;font-weight:600}
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;margin-top:-78px;padding-top:78px;background:radial-gradient(60% 75% at 24% 104%,var(--amber),#c1a259 26%,#668a70 52%,transparent 78%),linear-gradient(250deg,var(--deep),var(--teal) 45%,var(--mid));touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.hero:active{cursor:grabbing}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .in{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(16px,3vw,48px);align-items:center;min-height:min(calc(100svh - 78px),800px)}
+.hero .txt{padding-block:36px}
+.hero h1{font-size:clamp(31px,4.1vw,52px);font-weight:700;line-height:1.38}
+#spot{align-self:stretch;margin-block:20px 34px;display:grid;place-items:center}#spot img{width:min(80%,430px)}.live #spot img{display:none}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pick button{display:flex;align-items:center;gap:9px;min-height:50px;padding:6px 20px;border-radius:14px;border:1.5px solid #ffffff59;background:#0b454073;color:#fff;font:600 16px/1.4 Alexandria,Tahoma,sans-serif;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.pick button:hover{border-color:var(--gold);transform:translateY(-2px)}.pick button svg{color:var(--gold)}
+.pick [aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--deep)}.pick [aria-pressed=true] svg{color:inherit}
+#say{margin-top:18px;min-height:5.6em;max-width:46ch;font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.when{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px;font-weight:500;font-size:15px}
 .when span{display:flex;align-items:center;gap:8px}.when svg{color:var(--gold)}
-#stage{position:relative;align-self:stretch;min-height:clamp(500px,46vw,640px);touch-action:pan-y;cursor:grab;user-select:none}
-#stage:active{cursor:grabbing}
-#stage canvas,#stage .flat{position:absolute;inset:-4% -8% auto;width:116%;height:92%}
-#stage .flat{object-fit:contain;opacity:.9;max-width:none}#stage.live .flat{display:none}
-#stage .me{position:absolute;bottom:0;left:50%;width:min(74%,470px);transform:translateX(-50%);pointer-events:none}
 
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.chips button{font:700 16px/1.4 Cairo,Tahoma,sans-serif;color:var(--teal);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 18px;min-height:46px;cursor:pointer}
+.chips button{font:700 16px/1.4 Alexandria,Tahoma,sans-serif;color:var(--teal);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 18px;min-height:46px;cursor:pointer}
 .chips button:hover{border-color:var(--mid)}
 .chips [aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
 #find{background:var(--soft)}
@@ -69,7 +71,7 @@ header .btn{min-height:44px;padding-inline:18px}
 @keyframes turn{from{transform:rotateY(70deg);opacity:.2}}.pane{animation:turn .5s cubic-bezier(.2,.8,.2,1);transform-origin:100% 50%}
 .pane{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;align-items:flex-start}
 .pane[hidden]{display:none}
-.pane h3{font-size:26px;font-weight:800;color:var(--teal)}
+.pane h3{font-size:26px;font-weight:700;color:var(--teal)}
 .pane dl{width:100%;margin-block:14px 24px}
 .pane dl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;padding-block:12px;border-top:1px solid var(--line)}
 .pane dl div:first-child{border-top:0}
@@ -80,7 +82,7 @@ dt{color:var(--mute)}dd{font-weight:700}
 
 .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
 .svc>div{background:var(--teal);color:#fff;border-radius:20px;padding:28px 26px 18px}.svc>div:nth-child(2){background:var(--mid)}
-.svc h3{font-size:25px;font-weight:800;color:var(--gold);margin-bottom:8px}
+.svc h3{font-size:25px;font-weight:700;color:var(--gold);margin-bottom:8px}
 .svc li{padding-block:11px;border-top:1px solid #ffffff2e;font-weight:600}
 .svc small{display:block;font-size:15px;font-weight:400;color:#dcefea}
 .tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out;will-change:transform}
@@ -108,7 +110,7 @@ dt{color:var(--mute)}dd{font-weight:700}
 
 .tip{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,5vw,72px)}
 .tip li{padding-block:18px;border-top:1px solid #f3dfa3}.tip li:first-child{border-top:0;padding-top:0}
-.tip h3{font-size:20px;font-weight:800;color:var(--teal)}
+.tip h3{font-size:20px;font-weight:700;color:var(--teal)}
 #tips{background:var(--pale)}
 
 .go{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
@@ -127,9 +129,9 @@ footer .soc a{display:grid;place-items:center;width:44px;height:44px;border-radi
 
 @media(max-width:860px){
 nav{display:none}
-.hero{background:linear-gradient(180deg,var(--teal) 30%,var(--mid) 52%,#668a70 72%,var(--amber))}
+.hero{background:radial-gradient(130% 46% at 50% 0,#c1a259,#668a70 38%,transparent 82%),linear-gradient(180deg,var(--mid),var(--deep))}
 .hero .in,.ans,.doc,.tip,.go,.svc{grid-template-columns:minmax(0,1fr)}
-.hero .txt{padding-block:36px 0}#stage{min-height:460px}#stage .me{width:min(88%,400px)}
+.hero .in{min-height:0;gap:0}.hero .txt{padding-block:0 32px}#spot{order:-1;height:min(43svh,380px);margin:0}#spot img{width:auto;height:92%}.pick{gap:8px;margin-top:18px}.pick button{padding-inline:15px;font-size:15px}#say{font-size:16px;margin-top:14px}
 .pic{height:300px;order:-1}.ans{min-height:0}.reel{height:min(520px,125vw)}
 .doc img.me{max-width:420px}
 .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:9;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line)}
@@ -153,11 +155,12 @@ footer{padding-bottom:108px}
 <div class="in">
 <div class="txt">
 <h1>بشرتك وشعرك محتاجين تشخيص صح الأول</h1>
-<p>عيادة د. أمنية إيهاب، أخصائي الجلدية والتجميل والليزر في الفيوم. بنعرف السبب، وبعدها نحط خطة علاج واضحة تناسبك.</p>
-<div class="acts"><a class="btn gold" href="https://wa.me/201050525354"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967c-.273-.099-.471-.148-.67.15c-.197.297-.767.966-.94 1.164c-.173.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.018-.458.13-.606c.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625c.712.227 1.36.195 1.871.118c.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214l-3.741.982l.998-3.648l-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884c2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg>احجزي على واتساب</a><a class="btn ghost" href="tel:+201050525354"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.26167 3.60839C6.13611 2.6881 7.61003 2.83052 8.373 3.90917L9.63375 5.69335C10.2502 6.56518 10.184 7.75905 9.4775 8.50292L9.19039 8.80468C9.19039 8.80468 8.10843 9.94459 11.0634 13.0557C13.9995 16.1467 15.0867 15.0416 15.1005 15.0273L15.5566 14.5478C16.1861 13.8852 17.1672 13.7485 17.9726 14.2119L19.8837 15.3115C21.1105 16.0178 21.3807 17.7493 20.4218 18.7588L19.0009 20.2539C18.6399 20.634 18.1919 20.9119 17.6767 20.9629C16.0473 21.1237 12.0621 20.9464 7.81539 16.4756C3.81074 12.2594 3.09303 8.64533 3.00289 6.96581C2.96769 6.30938 3.25777 5.71723 3.69136 5.26074L5.26167 3.60839Z"/><path fill="currentColor" d="M14.121 1.25976C14.1463 1.2646 14.2278 1.27955 14.2705 1.28906C14.3558 1.30805 14.4747 1.33766 14.623 1.38085C14.9197 1.46729 15.3345 1.6098 15.832 1.83788C16.8283 2.29464 18.1544 3.09392 19.5302 4.46972C20.9059 5.8454 21.7053 7.17077 22.1621 8.16699C22.3902 8.66452 22.5326 9.0792 22.6191 9.37597C22.6623 9.52438 22.6909 9.64416 22.7099 9.72949C22.7193 9.77186 22.7266 9.80584 22.7314 9.83105L22.7373 9.8623C22.8034 10.2711 22.5288 10.6738 22.1201 10.7402C21.7124 10.8062 21.3275 10.53 21.2597 10.123C21.2576 10.1121 21.2522 10.0823 21.246 10.0547C21.2337 9.99931 21.2124 9.91168 21.1787 9.79589C21.111 9.56356 20.993 9.21766 20.7978 8.79199C20.408 7.94177 19.7072 6.76783 18.4697 5.53027C17.2318 4.29241 16.0573 3.591 15.207 3.20117C14.7816 3.00615 14.4364 2.88896 14.2041 2.82128C14.0882 2.78753 13.9424 2.75361 13.8867 2.74121C13.4797 2.67338 13.1937 2.2876 13.2597 1.87988C13.3259 1.47099 13.7122 1.19357 14.121 1.25976Z"/><path fill="currentColor" d="M13.4853 5.3291C13.5991 4.93087 14.0148 4.70066 14.413 4.81445L14.4189 4.8164L14.4267 4.81835L14.4462 4.82421C14.4613 4.82903 14.4805 4.8358 14.5029 4.84374C14.5478 4.85968 14.6078 4.88188 14.6806 4.91308C14.8263 4.97552 15.0251 5.07218 15.2695 5.21679C15.7589 5.50644 16.427 5.98763 17.2119 6.77246C17.9968 7.55743 18.4779 8.22635 18.7675 8.71581C18.9122 8.96023 19.0088 9.15903 19.0712 9.30468C19.1024 9.3774 19.1256 9.43655 19.1416 9.48144C19.1495 9.50386 19.1553 9.52301 19.1601 9.53808L19.1669 9.55761L19.1699 9.56933C19.1667 9.57042 19.1204 9.58654 18.4492 9.77831L19.1709 9.57226C19.2844 9.97042 19.0534 10.3853 18.6552 10.499C18.2604 10.6117 17.8493 10.3861 17.7314 9.99413L17.7275 9.98339C17.7222 9.96837 17.7109 9.9387 17.6923 9.8955C17.6553 9.80915 17.5881 9.66796 17.4765 9.47949C17.2535 9.10274 16.8512 8.53287 16.1513 7.833C15.4517 7.13337 14.8825 6.73078 14.5058 6.50781C14.3172 6.39619 14.1752 6.32899 14.0888 6.29199C14.0461 6.27369 14.017 6.26218 14.0019 6.25683L13.9912 6.2539C13.5991 6.13602 13.3725 5.72399 13.4853 5.3291Z"/></svg><span class="ltr">010 5052 5354</span></a></div>
+<div class="pick" role="group" aria-label="اختاري اللي يهمك"><button type="button" data-s="skin" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M9.29102 3.17903C10.7811 1.60697 13.2189 1.60701 14.709 3.17903C17.2262 5.83499 20.5889 9.96143 20.5889 13.0531C20.5889 17.9942 16.7435 22.0003 12 22.0003C7.25649 22.0003 3.41114 17.9942 3.41113 13.0531C3.41113 9.96143 6.77381 5.83499 9.29102 3.17903ZM11.5234 6.14192C11.2216 5.85845 10.7465 5.8734 10.4629 6.17513C9.35748 7.3511 8.0992 8.80279 7.0293 10.3294C6.79185 10.6686 6.87382 11.1367 7.21289 11.3743C7.55189 11.6118 8.02002 11.5294 8.25781 11.1908C9.27209 9.74349 10.4791 8.34884 11.5566 7.20247C11.8401 6.90073 11.825 6.42559 11.5234 6.14192Z" clip-rule="evenodd"/></svg>بشرة</button><button type="button" data-s="laser" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.66953 9.91436L8.73167 5.77133C10.711 3.09327 11.7007 1.75425 12.6241 2.03721C13.5474 2.32018 13.5474 3.96249 13.5474 7.24712V7.55682C13.5474 8.74151 13.5474 9.33386 13.926 9.70541L13.946 9.72466C14.3327 10.0884 14.9492 10.0884 16.1822 10.0884C18.4011 10.0884 19.5106 10.0884 19.8855 10.7613C19.8917 10.7724 19.8977 10.7837 19.9036 10.795C20.2576 11.4784 19.6152 12.3475 18.3304 14.0857L15.2683 18.2287C13.2889 20.9067 12.2992 22.2458 11.3758 21.9628C10.4525 21.6798 10.4525 20.0375 10.4525 16.7528L10.4526 16.4433C10.4526 15.2585 10.4526 14.6662 10.074 14.2946L10.054 14.2754C9.6673 13.9117 9.05079 13.9117 7.81775 13.9117C5.59888 13.9117 4.48945 13.9117 4.1145 13.2387C4.10829 13.2276 4.10225 13.2164 4.09639 13.205C3.74244 12.5217 4.3848 11.6526 5.66953 9.91436Z"/></svg>تجميل وليزر</button><button type="button" data-s="hair" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6.25 5.5C6.25 3.70508 7.70507 2.25 9.5 2.25C11.2949 2.25 12.75 3.70507 12.75 5.5C12.75 7.29493 11.2949 8.75 9.5 8.75H3C2.58579 8.75 2.25 8.41421 2.25 8C2.25 7.58579 2.58579 7.25 3 7.25H9.5C10.4665 7.25 11.25 6.4665 11.25 5.5C11.25 4.5335 10.4665 3.75 9.5 3.75C8.5335 3.75 7.75 4.5335 7.75 5.5V5.85714C7.75 6.27136 7.41421 6.60714 7 6.60714C6.58579 6.60714 6.25 6.27136 6.25 5.85714V5.5ZM14.25 7.5C14.25 5.15279 16.1528 3.25 18.5 3.25C20.8472 3.25 22.75 5.15279 22.75 7.5C22.75 9.84721 20.8472 11.75 18.5 11.75H2C1.58579 11.75 1.25 11.4142 1.25 11C1.25 10.5858 1.58579 10.25 2 10.25H18.5C20.0188 10.25 21.25 9.01878 21.25 7.5C21.25 5.98122 20.0188 4.75 18.5 4.75C16.9812 4.75 15.75 5.98122 15.75 7.5V8C15.75 8.41421 15.4142 8.75 15 8.75C14.5858 8.75 14.25 8.41421 14.25 8V7.5ZM3.25 14C3.25 13.5858 3.58579 13.25 4 13.25H18.5C20.8472 13.25 22.75 15.1528 22.75 17.5C22.75 19.8472 20.8472 21.75 18.5 21.75C16.1528 21.75 14.25 19.8472 14.25 17.5V17C14.25 16.5858 14.5858 16.25 15 16.25C15.4142 16.25 15.75 16.5858 15.75 17V17.5C15.75 19.0188 16.9812 20.25 18.5 20.25C20.0188 20.25 21.25 19.0188 21.25 17.5C21.25 15.9812 20.0188 14.75 18.5 14.75H4C3.58579 14.75 3.25 14.4142 3.25 14Z" clip-rule="evenodd"/></svg>شعر</button></div>
+<p id="say" aria-live="polite">عيادة د. أمنية إيهاب، أخصائي الجلدية والتجميل والليزر في الفيوم. بنعرف السبب، وبعدها نحط خطة علاج واضحة تناسبك.</p>
+<div class="acts"><a class="btn gold" id="book" href="https://wa.me/201050525354"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967c-.273-.099-.471-.148-.67.15c-.197.297-.767.966-.94 1.164c-.173.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.018-.458.13-.606c.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372c-.272.297-1.04 1.016-1.04 2.479c0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625c.712.227 1.36.195 1.871.118c.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214l-3.741.982l.998-3.648l-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884c2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></svg><span>احجزي على واتساب</span></a><a class="btn ghost" href="tel:+201050525354"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.26167 3.60839C6.13611 2.6881 7.61003 2.83052 8.373 3.90917L9.63375 5.69335C10.2502 6.56518 10.184 7.75905 9.4775 8.50292L9.19039 8.80468C9.19039 8.80468 8.10843 9.94459 11.0634 13.0557C13.9995 16.1467 15.0867 15.0416 15.1005 15.0273L15.5566 14.5478C16.1861 13.8852 17.1672 13.7485 17.9726 14.2119L19.8837 15.3115C21.1105 16.0178 21.3807 17.7493 20.4218 18.7588L19.0009 20.2539C18.6399 20.634 18.1919 20.9119 17.6767 20.9629C16.0473 21.1237 12.0621 20.9464 7.81539 16.4756C3.81074 12.2594 3.09303 8.64533 3.00289 6.96581C2.96769 6.30938 3.25777 5.71723 3.69136 5.26074L5.26167 3.60839Z"/><path fill="currentColor" d="M14.121 1.25976C14.1463 1.2646 14.2278 1.27955 14.2705 1.28906C14.3558 1.30805 14.4747 1.33766 14.623 1.38085C14.9197 1.46729 15.3345 1.6098 15.832 1.83788C16.8283 2.29464 18.1544 3.09392 19.5302 4.46972C20.9059 5.8454 21.7053 7.17077 22.1621 8.16699C22.3902 8.66452 22.5326 9.0792 22.6191 9.37597C22.6623 9.52438 22.6909 9.64416 22.7099 9.72949C22.7193 9.77186 22.7266 9.80584 22.7314 9.83105L22.7373 9.8623C22.8034 10.2711 22.5288 10.6738 22.1201 10.7402C21.7124 10.8062 21.3275 10.53 21.2597 10.123C21.2576 10.1121 21.2522 10.0823 21.246 10.0547C21.2337 9.99931 21.2124 9.91168 21.1787 9.79589C21.111 9.56356 20.993 9.21766 20.7978 8.79199C20.408 7.94177 19.7072 6.76783 18.4697 5.53027C17.2318 4.29241 16.0573 3.591 15.207 3.20117C14.7816 3.00615 14.4364 2.88896 14.2041 2.82128C14.0882 2.78753 13.9424 2.75361 13.8867 2.74121C13.4797 2.67338 13.1937 2.2876 13.2597 1.87988C13.3259 1.47099 13.7122 1.19357 14.121 1.25976Z"/><path fill="currentColor" d="M13.4853 5.3291C13.5991 4.93087 14.0148 4.70066 14.413 4.81445L14.4189 4.8164L14.4267 4.81835L14.4462 4.82421C14.4613 4.82903 14.4805 4.8358 14.5029 4.84374C14.5478 4.85968 14.6078 4.88188 14.6806 4.91308C14.8263 4.97552 15.0251 5.07218 15.2695 5.21679C15.7589 5.50644 16.427 5.98763 17.2119 6.77246C17.9968 7.55743 18.4779 8.22635 18.7675 8.71581C18.9122 8.96023 19.0088 9.15903 19.0712 9.30468C19.1024 9.3774 19.1256 9.43655 19.1416 9.48144C19.1495 9.50386 19.1553 9.52301 19.1601 9.53808L19.1669 9.55761L19.1699 9.56933C19.1667 9.57042 19.1204 9.58654 18.4492 9.77831L19.1709 9.57226C19.2844 9.97042 19.0534 10.3853 18.6552 10.499C18.2604 10.6117 17.8493 10.3861 17.7314 9.99413L17.7275 9.98339C17.7222 9.96837 17.7109 9.9387 17.6923 9.8955C17.6553 9.80915 17.5881 9.66796 17.4765 9.47949C17.2535 9.10274 16.8512 8.53287 16.1513 7.833C15.4517 7.13337 14.8825 6.73078 14.5058 6.50781C14.3172 6.39619 14.1752 6.32899 14.0888 6.29199C14.0461 6.27369 14.017 6.26218 14.0019 6.25683L13.9912 6.2539C13.5991 6.13602 13.3725 5.72399 13.4853 5.3291Z"/></svg><span class="ltr">010 5052 5354</span></a></div>
 <div class="when"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM12 7.25C11.5858 7.25 11.25 7.58579 11.25 8V12C11.25 12.1989 11.3291 12.3896 11.4697 12.5303L13.9697 15.0303C14.2626 15.3232 14.7374 15.3232 15.0303 15.0303C15.3232 14.7374 15.3232 14.2626 15.0303 13.9697L12.75 11.6895V8C12.75 7.58579 12.4142 7.25 12 7.25Z" clip-rule="evenodd"/></svg>الأحد للخميس، ٣ العصر لـ ١٠ مساءً</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 2C16.4183 2 20 6.00258 20 10.5C20 14.9622 17.4466 19.8128 13.4629 21.6748C12.5343 22.1088 11.4657 22.1088 10.5371 21.6748C6.55337 19.8128 4 14.9622 4 10.5C4 6.00258 7.58172 2 12 2ZM12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7Z" clip-rule="evenodd"/></svg>المسلة، برج سيتي تاور ١</span></div>
 </div>
-<div id="stage"><img class="flat" src="img/mark.svg" alt=""><img class="me" src="img/doctor.webp" width="880" height="840" fetchpriority="high" alt="د. أمنية إيهاب"></div>
+<div id="spot"><img src="img/mark.svg" alt="" width="415" height="440"></div>
 </div>
 </section>
 
@@ -257,6 +260,15 @@ document.getElementById('next').onclick=()=>go(at+1);document.getElementById('pr
 R.addEventListener('touchstart',e=>x0=K[at].classList.contains('play')?null:e.touches[0].clientX,{passive:true});R.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>45)go(at+(d>0?1:-1))});
 new IntersectionObserver(e=>{if(!e[0].isIntersecting)stop()}).observe(R);
 go(1);
+// الجزء الأول: كل اختيار بيغير الشكل والكلام
+const Q=document.querySelector('.hero'),say=document.getElementById('say'),book=document.getElementById('book'),base=say.textContent,O={
+skin:['هيدرافيشيال لبهتان البشرة، سكين بوسترز حسب احتياج بشرتك، وديرما بن وتقشير لآثار الحبوب.','احجزي كشف بشرة','بشرة'],
+laser:['بوتوكس وفيلر ومحفزات كولاجين، فراكشنال ليزر للندبات، وجلسات ليزر لمناطق الجسم.','احجزي تجميل أو ليزر','تجميل وليزر'],
+hair:['بلازما PRP، جروث فاكتورز وإكسوزومز، وعلاج التساقط الوراثي والقشرة ومشاكل الفروة.','احجزي كشف شعر','شعر']};
+for(const b of document.querySelectorAll('.pick button'))b.onclick=()=>{const off=b.getAttribute('aria-pressed')==='true',o=off?null:O[b.dataset.s];for(const x of b.parentNode.children)x.setAttribute('aria-pressed',!off&&x===b);
+say.textContent=o?o[0]:base;book.lastElementChild.textContent=o?o[1]:'احجزي على واتساب';book.href='https://wa.me/201050525354'+(o?'?text='+encodeURIComponent('مساء الخير، عايزة أحجز كشف '+o[2]):'');
+Q.dataset.want=off?'logo':b.dataset.s;Q.dispatchEvent(new CustomEvent('shape',{detail:Q.dataset.want}))};
+const top_=document.querySelector('header'),bar=()=>top_.classList.toggle('on',scrollY>20);addEventListener('scroll',bar,{passive:true});bar();
 addEventListener('load',()=>setTimeout(()=>import('./js/hero3d.js'),150));
 }
 </script>

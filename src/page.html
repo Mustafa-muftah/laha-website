@@ -17,16 +17,16 @@
 {"@context":"https://schema.org","@type":"MedicalClinic","name":"لها كلينك - د. أمنية إيهاب","alternateName":"LAHA Derma Clinic","medicalSpecialty":"Dermatology","telephone":["+201050525354","0842111124"],"address":{"@type":"PostalAddress","streetAddress":"المسلة، برج سيتي تاور 1، خلف مصر للتأمين، الدور الثالث أعلى Lorando","addressLocality":"الفيوم","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":29.3127027,"longitude":30.8511356},"openingHours":"Su-Th 15:00-22:00","sameAs":["https://www.facebook.com/LahaDermaClinic/","https://www.instagram.com/dr.omniaclinic/","https://www.tiktok.com/@dr.omniaclinic"]}
 </script>
 <style>
-@font-face{font-family:Cairo;src:url(fonts/cairo-arabic-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:Cairo;src:url(fonts/cairo-latin-wght-normal.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D}
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-arabic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+08A0-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D}
 :root{color-scheme:light;--deep:#0b4540;--teal:#0f5b55;--mid:#147870;--soft:#e8f3f1;--line:#c4e0dc;--gold:#fed86f;--amber:#f5ae44;--pale:#fff8e4;--ink:#0f2b27;--mute:#48625d}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.75 Cairo,Tahoma,sans-serif;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.85 Alexandria,Tahoma,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
 h1,h2,h3{text-wrap:balance}
-h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;line-height:1.3;color:var(--teal)}
+h2{font-size:clamp(26px,3.2vw,38px);font-weight:700;line-height:1.4;color:var(--teal)}
 a{color:inherit}
 svg{width:1.35em;height:1.35em;flex:none;fill:currentColor}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
@@ -38,29 +38,31 @@ svg{width:1.35em;height:1.35em;flex:none;fill:currentColor}
 .ghost{border:1.5px solid #ffffff80;color:#fff}.ghost:hover{background:#ffffff1f}
 .ltr{direction:ltr;unicode-bidi:isolate}
 
-header{position:sticky;top:0;z-index:9;background:var(--teal);color:#fff}
+header{position:sticky;top:0;z-index:9;color:#fff;transition:background .25s}header.on{background:var(--teal)}
 header .in{display:flex;align-items:center;gap:28px;min-height:78px}
-.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;text-decoration:none;margin-inline-end:auto}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;text-decoration:none;margin-inline-end:auto}
 .logo img{height:60px;width:auto}
 nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:600;padding-block:10px}nav a:hover{color:var(--gold)}
 header .btn{min-height:44px;padding-inline:18px}
 
-.hero{position:relative;color:#fff;background:linear-gradient(260deg,var(--teal) 22%,var(--mid) 44%,#4a816c 60%,#9f9862 78%,var(--amber) 98%);overflow:hidden}
-.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,48px);align-items:center}
-.hero .txt{padding-block:clamp(40px,5vw,72px);position:relative;z-index:2}
-.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:900;line-height:1.28}
-.hero p{font-size:clamp(17px,1.6vw,20px);margin-top:18px;max-width:42ch}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.when{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:30px;font-weight:600}
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;margin-top:-78px;padding-top:78px;background:radial-gradient(60% 75% at 24% 104%,var(--amber),#c1a259 26%,#668a70 52%,transparent 78%),linear-gradient(250deg,var(--deep),var(--teal) 45%,var(--mid));touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.hero:active{cursor:grabbing}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .in{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(16px,3vw,48px);align-items:center;min-height:min(calc(100svh - 78px),800px)}
+.hero .txt{padding-block:36px}
+.hero h1{font-size:clamp(31px,4.1vw,52px);font-weight:700;line-height:1.38}
+#spot{align-self:stretch;margin-block:20px 34px;display:grid;place-items:center}#spot img{width:min(80%,430px)}.live #spot img{display:none}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pick button{display:flex;align-items:center;gap:9px;min-height:50px;padding:6px 20px;border-radius:14px;border:1.5px solid #ffffff59;background:#0b454073;color:#fff;font:600 16px/1.4 Alexandria,Tahoma,sans-serif;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.pick button:hover{border-color:var(--gold);transform:translateY(-2px)}.pick button svg{color:var(--gold)}
+.pick [aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--deep)}.pick [aria-pressed=true] svg{color:inherit}
+#say{margin-top:18px;min-height:5.6em;max-width:46ch;font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.when{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px;font-weight:500;font-size:15px}
 .when span{display:flex;align-items:center;gap:8px}.when svg{color:var(--gold)}
-#stage{position:relative;align-self:stretch;min-height:clamp(500px,46vw,640px);touch-action:pan-y;cursor:grab;user-select:none}
-#stage:active{cursor:grabbing}
-#stage canvas,#stage .flat{position:absolute;inset:-4% -8% auto;width:116%;height:92%}
-#stage .flat{object-fit:contain;opacity:.9;max-width:none}#stage.live .flat{display:none}
-#stage .me{position:absolute;bottom:0;left:50%;width:min(74%,470px);transform:translateX(-50%);pointer-events:none}
 
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.chips button{font:700 16px/1.4 Cairo,Tahoma,sans-serif;color:var(--teal);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 18px;min-height:46px;cursor:pointer}
+.chips button{font:700 16px/1.4 Alexandria,Tahoma,sans-serif;color:var(--teal);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 18px;min-height:46px;cursor:pointer}
 .chips button:hover{border-color:var(--mid)}
 .chips [aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
 #find{background:var(--soft)}
@@ -69,7 +71,7 @@ header .btn{min-height:44px;padding-inline:18px}
 @keyframes turn{from{transform:rotateY(70deg);opacity:.2}}.pane{animation:turn .5s cubic-bezier(.2,.8,.2,1);transform-origin:100% 50%}
 .pane{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;align-items:flex-start}
 .pane[hidden]{display:none}
-.pane h3{font-size:26px;font-weight:800;color:var(--teal)}
+.pane h3{font-size:26px;font-weight:700;color:var(--teal)}
 .pane dl{width:100%;margin-block:14px 24px}
 .pane dl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;padding-block:12px;border-top:1px solid var(--line)}
 .pane dl div:first-child{border-top:0}
@@ -80,7 +82,7 @@ dt{color:var(--mute)}dd{font-weight:700}
 
 .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
 .svc>div{background:var(--teal);color:#fff;border-radius:20px;padding:28px 26px 18px}.svc>div:nth-child(2){background:var(--mid)}
-.svc h3{font-size:25px;font-weight:800;color:var(--gold);margin-bottom:8px}
+.svc h3{font-size:25px;font-weight:700;color:var(--gold);margin-bottom:8px}
 .svc li{padding-block:11px;border-top:1px solid #ffffff2e;font-weight:600}
 .svc small{display:block;font-size:15px;font-weight:400;color:#dcefea}
 .tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out;will-change:transform}
@@ -108,7 +110,7 @@ dt{color:var(--mute)}dd{font-weight:700}
 
 .tip{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,5vw,72px)}
 .tip li{padding-block:18px;border-top:1px solid #f3dfa3}.tip li:first-child{border-top:0;padding-top:0}
-.tip h3{font-size:20px;font-weight:800;color:var(--teal)}
+.tip h3{font-size:20px;font-weight:700;color:var(--teal)}
 #tips{background:var(--pale)}
 
 .go{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center}
@@ -127,9 +129,9 @@ footer .soc a{display:grid;place-items:center;width:44px;height:44px;border-radi
 
 @media(max-width:860px){
 nav{display:none}
-.hero{background:linear-gradient(180deg,var(--teal) 30%,var(--mid) 52%,#668a70 72%,var(--amber))}
+.hero{background:radial-gradient(130% 46% at 50% 0,#c1a259,#668a70 38%,transparent 82%),linear-gradient(180deg,var(--mid),var(--deep))}
 .hero .in,.ans,.doc,.tip,.go,.svc{grid-template-columns:minmax(0,1fr)}
-.hero .txt{padding-block:36px 0}#stage{min-height:460px}#stage .me{width:min(88%,400px)}
+.hero .in{min-height:0;gap:0}.hero .txt{padding-block:0 32px}#spot{order:-1;height:min(43svh,380px);margin:0}#spot img{width:auto;height:92%}.pick{gap:8px;margin-top:18px}.pick button{padding-inline:15px;font-size:15px}#say{font-size:16px;margin-top:14px}
 .pic{height:300px;order:-1}.ans{min-height:0}.reel{height:min(520px,125vw)}
 .doc img.me{max-width:420px}
 .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:9;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line)}
@@ -153,11 +155,12 @@ footer{padding-bottom:108px}
 <div class="in">
 <div class="txt">
 <h1>بشرتك وشعرك محتاجين تشخيص صح الأول</h1>
-<p>عيادة د. أمنية إيهاب، أخصائي الجلدية والتجميل والليزر في الفيوم. بنعرف السبب، وبعدها نحط خطة علاج واضحة تناسبك.</p>
-<div class="acts"><a class="btn gold" href="https://wa.me/201050525354">{{whatsapp}}احجزي على واتساب</a><a class="btn ghost" href="tel:+201050525354">{{phone-calling-bold}}<span class="ltr">010 5052 5354</span></a></div>
+<div class="pick" role="group" aria-label="اختاري اللي يهمك"><button type="button" data-s="skin" aria-pressed="false">{{waterdrop-bold}}بشرة</button><button type="button" data-s="laser" aria-pressed="false">{{bolt-bold}}تجميل وليزر</button><button type="button" data-s="hair" aria-pressed="false">{{wind-bold}}شعر</button></div>
+<p id="say" aria-live="polite">عيادة د. أمنية إيهاب، أخصائي الجلدية والتجميل والليزر في الفيوم. بنعرف السبب، وبعدها نحط خطة علاج واضحة تناسبك.</p>
+<div class="acts"><a class="btn gold" id="book" href="https://wa.me/201050525354">{{whatsapp}}<span>احجزي على واتساب</span></a><a class="btn ghost" href="tel:+201050525354">{{phone-calling-bold}}<span class="ltr">010 5052 5354</span></a></div>
 <div class="when"><span>{{clock-circle-bold}}الأحد للخميس، ٣ العصر لـ ١٠ مساءً</span><span>{{map-point-bold}}المسلة، برج سيتي تاور ١</span></div>
 </div>
-<div id="stage"><img class="flat" src="img/mark.svg" alt=""><img class="me" src="img/doctor.webp" width="880" height="840" fetchpriority="high" alt="د. أمنية إيهاب"></div>
+<div id="spot"><img src="img/mark.svg" alt="" width="415" height="440"></div>
 </div>
 </section>
 
@@ -257,6 +260,15 @@ document.getElementById('next').onclick=()=>go(at+1);document.getElementById('pr
 R.addEventListener('touchstart',e=>x0=K[at].classList.contains('play')?null:e.touches[0].clientX,{passive:true});R.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>45)go(at+(d>0?1:-1))});
 new IntersectionObserver(e=>{if(!e[0].isIntersecting)stop()}).observe(R);
 go(1);
+// الجزء الأول: كل اختيار بيغير الشكل والكلام
+const Q=document.querySelector('.hero'),say=document.getElementById('say'),book=document.getElementById('book'),base=say.textContent,O={
+skin:['هيدرافيشيال لبهتان البشرة، سكين بوسترز حسب احتياج بشرتك، وديرما بن وتقشير لآثار الحبوب.','احجزي كشف بشرة','بشرة'],
+laser:['بوتوكس وفيلر ومحفزات كولاجين، فراكشنال ليزر للندبات، وجلسات ليزر لمناطق الجسم.','احجزي تجميل أو ليزر','تجميل وليزر'],
+hair:['بلازما PRP، جروث فاكتورز وإكسوزومز، وعلاج التساقط الوراثي والقشرة ومشاكل الفروة.','احجزي كشف شعر','شعر']};
+for(const b of document.querySelectorAll('.pick button'))b.onclick=()=>{const off=b.getAttribute('aria-pressed')==='true',o=off?null:O[b.dataset.s];for(const x of b.parentNode.children)x.setAttribute('aria-pressed',!off&&x===b);
+say.textContent=o?o[0]:base;book.lastElementChild.textContent=o?o[1]:'احجزي على واتساب';book.href='https://wa.me/201050525354'+(o?'?text='+encodeURIComponent('مساء الخير، عايزة أحجز كشف '+o[2]):'');
+Q.dataset.want=off?'logo':b.dataset.s;Q.dispatchEvent(new CustomEvent('shape',{detail:Q.dataset.want}))};
+const top_=document.querySelector('header'),bar=()=>top_.classList.toggle('on',scrollY>20);addEventListener('scroll',bar,{passive:true});bar();
 addEventListener('load',()=>setTimeout(()=>import('./js/hero3d.js'),150));
 }
 </script>
