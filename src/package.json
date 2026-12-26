@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@iconify-json/simple-icons": "1.2.107",
+    "@iconify-json/solar": "1.2.18",
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}
