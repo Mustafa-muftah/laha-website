@@ -7,6 +7,7 @@
     "@iconify-json/simple-icons": "1.2.107",
     "@iconify-json/solar": "1.2.18",
     "esbuild": "0.28.2",
-    "three": "0.188.0"
+    "three": "0.188.0",
+    "@iconify-json/lucide": "1.2.169"
   }
 }
