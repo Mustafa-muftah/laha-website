@@ -108,7 +108,7 @@ dt{color:var(--mute);font-size:16px}dd{font-size:20px;line-height:1.6;color:var(
 .card video{display:block;width:100%;height:100%;object-fit:cover}
 .card button{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:22px;border:0;background:none;color:var(--deep);cursor:pointer;font:inherit}
 .card button b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.card button svg{width:68px;height:68px;padding:19px;border-radius:50%;background:var(--gold)}.card button:hover svg{background:#fff}
+.card button svg path{fill:currentColor}.card button svg{width:68px;height:68px;padding:19px;border-radius:50%;background:var(--gold)}.card button:hover svg{background:#fff}
 .card.off button svg{width:50px;height:50px;padding:14px}.card.play button{display:none}
 .step{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:22px}.step p{min-width:min(260px,56vw);text-align:center;font-weight:500}
 .step button{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;border:1.5px solid #ffffff59;background:none;color:#fff;cursor:pointer}.step button:hover{background:var(--gold);color:var(--deep)}
@@ -160,8 +160,8 @@ footer{padding-bottom:108px}
 <h1><span>هنزوّد <em>جمالك</em>،</span> <span>ونبرز <em>أحلى</em> ما فيكي</span></h1>
 <div class="pick" role="group" aria-label="اختاري اللي يهمك"><button type="button" data-s="skin" aria-pressed="false">بشرة</button><button type="button" data-s="laser" aria-pressed="false">تجميل وليزر</button><button type="button" data-s="hair" aria-pressed="false">شعر</button></div>
 <p id="say" aria-live="polite">عيادة د. أمنية إيهاب، أخصائي الجلدية والتجميل والليزر في الفيوم. بنعرف السبب، وبعدها نحط خطة علاج واضحة تناسبك.</p>
-<div class="acts"><a class="btn gold" id="book" href="https://wa.me/201050525354">{{whatsapp}}<span>احجزي على واتساب</span></a><a class="btn ghost" href="tel:+201050525354">{{phone-calling-line-duotone}}<span class="ltr">010 5052 5354</span></a></div>
-<a class="when" href="#visit">{{map-point-line-duotone}}<span>الفيوم، المسلة، برج سيتي تاور ١</span></a>
+<div class="acts"><a class="btn gold" id="book" href="https://wa.me/201050525354">{{whatsapp}}<span>احجزي على واتساب</span></a><a class="btn ghost" href="tel:+201050525354">{{lucide:phone}}<span class="ltr">010 5052 5354</span></a></div>
+<a class="when" href="#visit">{{lucide:map-pin}}<span>الفيوم، المسلة، برج سيتي تاور ١</span></a>
 </div>
 <div id="spot"><img src="img/mark.svg" alt="" width="415" height="440"></div>
 </div>
@@ -197,23 +197,23 @@ footer{padding-bottom:108px}
 <h2>اسمعي من د. أمنية</h2>
 <p class="lead">اختاري فيديو وشغّليه هنا على طول.</p>
 <div class="reel" id="reel">
-<div class="card"><video src="video/problems.mp4" poster="img/v-problems.jpg" width="540" height="960" preload="none" playsinline aria-label="حل مشاكل بشرتك في دقيقة"></video><button type="button">{{play-bold}}<b>حل مشاكل بشرتك في دقيقة</b></button></div>
-<div class="card"><video src="video/story.mp4" poster="img/v-story.jpg" width="540" height="960" preload="none" playsinline aria-label="حكاية د. أمنية"></video><button type="button">{{play-bold}}<b>حكاية د. أمنية</b></button></div>
-<div class="card"><video src="video/boosters.mp4" poster="img/v-boosters.jpg" width="540" height="960" preload="none" playsinline aria-label="السكين بوسترز حلوة فعلًا؟"></video><button type="button">{{play-bold}}<b>السكين بوسترز حلوة فعلًا؟</b></button></div>
+<div class="card"><video src="video/problems.mp4" poster="img/v-problems.jpg" width="540" height="960" preload="none" playsinline aria-label="حل مشاكل بشرتك في دقيقة"></video><button type="button">{{lucide:play}}<b>حل مشاكل بشرتك في دقيقة</b></button></div>
+<div class="card"><video src="video/story.mp4" poster="img/v-story.jpg" width="540" height="960" preload="none" playsinline aria-label="حكاية د. أمنية"></video><button type="button">{{lucide:play}}<b>حكاية د. أمنية</b></button></div>
+<div class="card"><video src="video/boosters.mp4" poster="img/v-boosters.jpg" width="540" height="960" preload="none" playsinline aria-label="السكين بوسترز حلوة فعلًا؟"></video><button type="button">{{lucide:play}}<b>السكين بوسترز حلوة فعلًا؟</b></button></div>
 </div>
-<div class="step"><button type="button" id="prev" aria-label="الفيديو السابق">{{alt-arrow-right-bold}}</button><p id="now" aria-live="polite"></p><button type="button" id="next" aria-label="الفيديو التالي">{{alt-arrow-left-bold}}</button></div>
+<div class="step"><button type="button" id="prev" aria-label="الفيديو السابق">{{lucide:chevron-right}}</button><p id="now" aria-live="polite"></p><button type="button" id="next" aria-label="الفيديو التالي">{{lucide:chevron-left}}</button></div>
 </div></section>
 
 <section class="sec" id="visit"><div class="in go">
 <div>
 <h2>مستنيينك في العيادة</h2>
 <ul>
-<li>{{map-point-line-duotone}}<div><b>العنوان</b>الفيوم، المسلة، برج سيتي تاور ١، خلف مصر للتأمين، الدور الثالث أعلى Lorando</div></li>
-<li>{{clock-circle-line-duotone}}<div><b>المواعيد</b>من الأحد للخميس، ٣ العصر لـ ١٠ مساءً. الجمعة والسبت إجازة.</div></li>
-<li>{{phone-calling-line-duotone}}<div><b>التليفون</b><a class="ltr" href="tel:+201050525354">010 5052 5354</a> أو <a class="ltr" href="tel:0842111124">084 211 1124</a></div></li>
-<li>{{chat-round-like-line-duotone}}<div><b>تابعينا</b><a href="https://www.facebook.com/LahaDermaClinic/">فيسبوك</a>، <a href="https://www.instagram.com/dr.omniaclinic/">إنستجرام</a>، <a href="https://www.tiktok.com/@dr.omniaclinic">تيك توك</a></div></li>
+<li>{{lucide:map-pin}}<div><b>العنوان</b>الفيوم، المسلة، برج سيتي تاور ١، خلف مصر للتأمين، الدور الثالث أعلى Lorando</div></li>
+<li>{{lucide:clock}}<div><b>المواعيد</b>من الأحد للخميس، ٣ العصر لـ ١٠ مساءً. الجمعة والسبت إجازة.</div></li>
+<li>{{lucide:phone}}<div><b>التليفون</b><a class="ltr" href="tel:+201050525354">010 5052 5354</a> أو <a class="ltr" href="tel:0842111124">084 211 1124</a></div></li>
+<li>{{lucide:heart}}<div><b>تابعينا</b><a href="https://www.facebook.com/LahaDermaClinic/">فيسبوك</a>، <a href="https://www.instagram.com/dr.omniaclinic/">إنستجرام</a>، <a href="https://www.tiktok.com/@dr.omniaclinic">تيك توك</a></div></li>
 </ul>
-<div class="acts"><a class="btn gold" href="https://wa.me/201050525354">{{whatsapp}}احجزي على واتساب</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=29.3127027%2C30.8511356&amp;query_place_id=ChIJcQQf4gd5WRQRkfwxt6GRGv8">{{map-point-line-duotone}}افتحي الخريطة</a></div>
+<div class="acts"><a class="btn gold" href="https://wa.me/201050525354">{{whatsapp}}احجزي على واتساب</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=29.3127027%2C30.8511356&amp;query_place_id=ChIJcQQf4gd5WRQRkfwxt6GRGv8">{{lucide:map-pin}}افتحي الخريطة</a></div>
 </div>
 <img src="img/opening.webp" width="1280" height="1720" loading="lazy" alt="د. أمنية في احتفال عيد ميلاد لها كلينك التاني">
 </div></section>
@@ -221,7 +221,7 @@ footer{padding-bottom:108px}
 
 <footer><div class="in"><b>لها كلينك – د. أمنية إيهاب</b><span>المعلومات هنا للتوعية ومش بديل عن الكشف.</span>
 <div class="soc"><a href="https://www.facebook.com/LahaDermaClinic/" aria-label="فيسبوك">{{facebook}}</a><a href="https://www.instagram.com/dr.omniaclinic/" aria-label="إنستجرام">{{instagram}}</a><a href="https://www.tiktok.com/@dr.omniaclinic" aria-label="تيك توك">{{tiktok}}</a><a href="https://wa.me/201050525354" aria-label="واتساب">{{whatsapp}}</a></div></div></footer>
-<div class="bar"><a class="btn gold" id="book2" href="https://wa.me/201050525354">{{whatsapp}}احجزي</a><a class="btn call" href="tel:+201050525354">{{phone-calling-line-duotone}}اتصلي</a></div>
+<div class="bar"><a class="btn gold" id="book2" href="https://wa.me/201050525354">{{whatsapp}}احجزي</a><a class="btn call" href="tel:+201050525354">{{lucide:phone}}اتصلي</a></div>
 
 <script>
 {
