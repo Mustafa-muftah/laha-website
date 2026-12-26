@@ -54,13 +54,13 @@ header .btn{min-height:44px;padding-inline:18px}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 .hero .in{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(16px,2vw,32px);align-items:center;min-height:calc(100svh - 78px)}
 .hero .txt{padding-block:36px;opacity:calc(1 - var(--l,0)*2.2);transform:translateY(calc(var(--l,0)*-90px))}
-.hero h1{font-size:clamp(38px,5.2vw,70px);line-height:1.3}
+.hero h1{font-size:clamp(38px,4.9vw,62px);line-height:1.35}.hero h1 span{display:block;white-space:nowrap}.hero h1 em{font-style:normal;color:var(--gold)}
 #spot{align-self:stretch;margin-block:6px 26px;margin-inline-end:-7vw;display:grid;place-items:center}#spot img{width:min(80%,520px)}.live #spot img{display:none}
 .after{position:relative;z-index:1;margin-top:42svh;border-radius:44px 44px 0 0}
 .pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.pick button{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 22px;border-radius:26px;border:1px solid #ffffff59;background:#0b454059;color:#fff;font:400 17px/1.4 Tajawal,Tahoma,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.pick button:hover{border-color:var(--gold)}.pick button svg{width:26px;height:26px;color:var(--gold)}
-.pick [aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--deep)}.pick [aria-pressed=true] svg{color:inherit}
+.pick button{display:flex;align-items:center;gap:10px;min-height:56px;padding:5px 6px 5px 22px;border-radius:28px;border:1px solid #ffffff59;background:#0b454059;color:#fff;font:400 17px/1.4 Tajawal,Tahoma,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.pick button:hover{border-color:var(--gold)}.pick i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--deep);transition:background .2s,color .2s}.pick i svg{width:26px;height:26px}
+.pick [aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--deep)}.pick [aria-pressed=true] i{background:var(--deep);color:var(--gold)}
 .lock svg,svg.lock{transform:rotate(90deg)}
 #say{margin-top:20px;min-height:5.4em;max-width:44ch;font-size:18px}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
@@ -131,7 +131,7 @@ footer .soc a{display:grid;place-items:center;width:44px;height:44px;border-radi
 nav{display:none}
 .hero{background:radial-gradient(130% 46% at 50% 0,#c1a259,#668a70 38%,transparent 82%),linear-gradient(180deg,var(--mid),var(--deep))}
 .hero .in,.ans,.doc,.go,.svc{grid-template-columns:minmax(0,1fr)}
-.hero .in{min-height:0;gap:0}.hero .txt{padding-block:0 10px}.hero h1{font-size:clamp(34px,10vw,44px)}.after{margin-top:26svh;border-radius:30px 30px 0 0}#spot{order:-1;height:min(39svh,400px);margin:0 -10px}.hero .in{padding-bottom:84px}.hero .acts{display:none}.pick{flex-wrap:nowrap}#spot img{width:auto;height:92%}.pick{gap:8px;margin-top:18px}.pick button{padding-inline:clamp(9px,3.4vw,15px);gap:7px;font-size:16px;white-space:nowrap}.pick button svg{width:22px;height:22px}#say{font-size:17px;margin-top:16px;min-height:0}.when{margin-top:8px}
+.hero .in{min-height:0;gap:0}.hero .txt{padding-block:0 10px}.hero h1{font-size:clamp(32px,10.4vw,56px)}.after{margin-top:26svh;border-radius:30px 30px 0 0}#spot{order:-1;height:min(39svh,400px);margin:0 -10px}.hero .in{padding-bottom:84px}.hero .acts{display:none}.pick{flex-wrap:nowrap}#spot img{width:auto;height:92%}.pick{gap:8px;margin-top:18px}.pick{gap:6px}.pick button{min-height:48px;padding:4px 5px 4px clamp(8px,3.2vw,15px);gap:clamp(5px,2vw,8px);font-size:16px;white-space:nowrap}.pick i{width:clamp(30px,9.4vw,38px);height:clamp(30px,9.4vw,38px)}.pick i svg{width:22px;height:22px}#say{font-size:17px;margin-top:16px;min-height:0}.when{margin-top:8px}
 .pic{display:none}.ans{min-height:0;border-radius:24px}.chips{flex-flow:row wrap;justify-content:flex-start;gap:4px;padding:14px;border:0;border-bottom:1px solid var(--line)}.chips button{min-height:46px;padding:4px 14px;gap:8px;font-size:16px}.chips button svg{width:22px;height:22px}.reel{height:min(520px,125vw)}
 .doc img.me{max-width:420px}
 .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:9;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line)}
@@ -139,6 +139,7 @@ nav{display:none}
 header .btn{display:none}
 footer{padding-bottom:108px}
 }
+@media(max-width:374px){.pick{flex-wrap:wrap}}
 @media(max-width:520px){.acts .btn{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
@@ -155,8 +156,8 @@ footer{padding-bottom:108px}
 <section class="hero">
 <div class="in">
 <div class="txt">
-<h1>هنزوّد جمالك، ونبرز أحلى ما فيكي</h1>
-<div class="pick" role="group" aria-label="اختاري اللي يهمك"><button type="button" data-s="skin" aria-pressed="false">{{waterdrop-line-duotone}}بشرة</button><button type="button" data-s="laser" aria-pressed="false">{{stars-line-duotone}}تجميل وليزر</button><button type="button" data-s="hair" aria-pressed="false" class="lock">{{water-line-duotone}}شعر</button></div>
+<h1><span>هنزوّد <em>جمالك</em>،</span> <span>ونبرز <em>أحلى</em> ما فيكي</span></h1>
+<div class="pick" role="group" aria-label="اختاري اللي يهمك"><button type="button" data-s="skin" aria-pressed="false"><i>{{waterdrop-bold}}</i>بشرة</button><button type="button" data-s="laser" aria-pressed="false"><i>{{stars-bold}}</i>تجميل وليزر</button><button type="button" data-s="hair" aria-pressed="false" class="lock"><i>{{water-bold}}</i>شعر</button></div>
 <p id="say" aria-live="polite">عيادة د. أمنية إيهاب، أخصائي الجلدية والتجميل والليزر في الفيوم. بنعرف السبب، وبعدها نحط خطة علاج واضحة تناسبك.</p>
 <div class="acts"><a class="btn gold" id="book" href="https://wa.me/201050525354">{{whatsapp}}<span>احجزي على واتساب</span></a><a class="btn ghost" href="tel:+201050525354">{{phone-calling-line-duotone}}<span class="ltr">010 5052 5354</span></a></div>
 <a class="when" href="#visit">{{map-point-line-duotone}}<span>الفيوم، المسلة، برج سيتي تاور ١</span></a>
@@ -175,9 +176,9 @@ footer{padding-bottom:108px}
 <section class="sec" id="services"><div class="in">
 <h2>خدمات العيادة</h2>
 <div class="svc">
-<div class="tilt"><h3>{{waterdrop-line-duotone}}البشرة</h3><ul><li>هيدرافيشيال<small>لبهتان البشرة</small></li><li>سكين بوسترز<small>أنواع مختلفة حسب احتياج بشرتك</small></li><li>ميزوثيرابي وإكسوزومز</li><li>ديرما بن وتقشير<small>لآثار الحبوب</small></li></ul></div>
-<div class="tilt"><h3>{{stars-line-duotone}}التجميل والليزر</h3><ul><li>بوتوكس<small>للتجاعيد اللي بتظهر مع الحركة</small></li><li>فيلر ومحفزات كولاجين</li><li>فراكشنال ليزر<small>للندبات وآثار الحبوب</small></li><li>جلسات ليزر لمناطق الجسم</li></ul></div>
-<div class="tilt"><h3 class="lock">{{water-line-duotone}}الشعر</h3><ul><li>بلازما الشعر PRP<small>لتقليل التساقط وتقوية الشعر</small></li><li>جروث فاكتورز وإكسوزومز</li><li>علاج التساقط الوراثي</li><li>علاج القشرة ومشاكل الفروة</li></ul></div>
+<div class="tilt"><h3>{{waterdrop-bold}}البشرة</h3><ul><li>هيدرافيشيال<small>لبهتان البشرة</small></li><li>سكين بوسترز<small>أنواع مختلفة حسب احتياج بشرتك</small></li><li>ميزوثيرابي وإكسوزومز</li><li>ديرما بن وتقشير<small>لآثار الحبوب</small></li></ul></div>
+<div class="tilt"><h3>{{stars-bold}}التجميل والليزر</h3><ul><li>بوتوكس<small>للتجاعيد اللي بتظهر مع الحركة</small></li><li>فيلر ومحفزات كولاجين</li><li>فراكشنال ليزر<small>للندبات وآثار الحبوب</small></li><li>جلسات ليزر لمناطق الجسم</li></ul></div>
+<div class="tilt"><h3 class="lock">{{water-bold}}الشعر</h3><ul><li>بلازما الشعر PRP<small>لتقليل التساقط وتقوية الشعر</small></li><li>جروث فاكتورز وإكسوزومز</li><li>علاج التساقط الوراثي</li><li>علاج القشرة ومشاكل الفروة</li></ul></div>
 </div>
 </div></section>
 
