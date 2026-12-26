@@ -59,9 +59,9 @@ header .btn{min-height:44px;padding-inline:18px}
 .after{position:relative;z-index:1;margin-top:42svh;border-radius:44px 44px 0 0}
 .pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .pick button::after{content:"";position:absolute;inset:-9px -4px}
-.pick button{position:relative;padding:4px 16px 0;border-radius:20px;white-space:nowrap;border:1px solid #ffffff59;background:#0b454059;color:#fff;font:400 17px/1.4 Tajawal,Tahoma,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.pick button:hover{border-color:var(--gold)}
-.pick [aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.pick button{position:relative;padding:3px 16px 1px;border-radius:20px;white-space:nowrap;border:1px solid #ffffff59;background:linear-gradient(var(--gold),var(--gold)) 100% 0/0 100% no-repeat #0b454059;color:#fff;font:400 17px/1.4 Tajawal,Tahoma,sans-serif;cursor:pointer;transition:background-size .38s cubic-bezier(.3,.7,.2,1),color .25s,border-color .25s,box-shadow .3s}
+@media(hover:hover){.pick button:hover{background-size:100% 100%;border-color:var(--gold);color:var(--deep);box-shadow:0 0 24px #fed86f59}}
+.pick [aria-pressed=true]{background-size:100% 100%;border-color:var(--gold);color:var(--deep)}
 .lock svg,svg.lock{transform:rotate(90deg)}
 #say{margin-top:20px;min-height:5.4em;max-width:44ch;font-size:18px}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
@@ -258,10 +258,10 @@ const Q=document.querySelector('.hero'),say=document.getElementById('say'),book=
 skin:['هيدرافيشيال لبهتان البشرة، سكين بوسترز حسب احتياج بشرتك، وديرما بن وتقشير لآثار الحبوب.','احجزي كشف بشرة','بشرة'],
 laser:['بوتوكس وفيلر ومحفزات كولاجين، فراكشنال ليزر للندبات، وجلسات ليزر لمناطق الجسم.','احجزي تجميل أو ليزر','تجميل وليزر'],
 hair:['بلازما PRP، جروث فاكتورز وإكسوزومز، وعلاج التساقط الوراثي والقشرة ومشاكل الفروة.','احجزي كشف شعر','شعر']};
-for(const b of document.querySelectorAll('.pick button'))b.onclick=()=>{const off=b.getAttribute('aria-pressed')==='true',o=off?null:O[b.dataset.s];for(const x of b.parentNode.children)x.setAttribute('aria-pressed',!off&&x===b);
+for(const b of document.querySelectorAll('.pick button')){b.onpointerenter=e=>{if(e.pointerType==='mouse')Q.dispatchEvent(new Event('puff'))};b.onclick=()=>{const off=b.getAttribute('aria-pressed')==='true',o=off?null:O[b.dataset.s];for(const x of b.parentNode.children)x.setAttribute('aria-pressed',!off&&x===b);
 say.textContent=o?o[0]:base;book.lastElementChild.textContent=o?o[1]:'احجزي على واتساب';book.href='https://wa.me/201050525354'+(o?'?text='+encodeURIComponent('مساء الخير، عايزة أحجز كشف '+o[2]):'');
 document.getElementById('book2').href=book.href;
-Q.dataset.want=off?'logo':b.dataset.s;Q.dispatchEvent(new CustomEvent('shape',{detail:Q.dataset.want}))};
+Q.dataset.want=off?'logo':b.dataset.s;Q.dispatchEvent(new CustomEvent('shape',{detail:Q.dataset.want}))};}
 const head=document.querySelector('header'),find=document.getElementById('find');
 const leave=()=>{const h=Q.offsetHeight,v=innerHeight,tall=Math.max(0,h-v),gap=parseFloat(getComputedStyle(find).marginTop),y=scrollY;Q.style.setProperty('--stick',-tall+'px');
 Q.l=calm.matches?0:Math.min(1,Math.max(0,(y-tall)/(gap+v*.75)));Q.style.setProperty('--l',Q.l.toFixed(3));Q.gone=y>tall+gap+v;Q.querySelector('.txt').style.pointerEvents=Q.l>.4?'none':'';head.classList.toggle('on',y>(tall>120?20:tall+gap+v-84));Q.dispatchEvent(new Event('leave'))};

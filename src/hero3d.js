@@ -98,6 +98,7 @@ addEventListener('pointerup',e=>{if(drag===null)return;drag=null;if(e.pointerTyp
  const b=spot.getBoundingClientRect();if(moved<.05&&e.clientX>b.left&&e.clientX<b.right&&e.clientY>b.top&&e.clientY<b.bottom&&!still){flap=1;U.burst.value=now==='logo'?.75:.45}kick()});
 addEventListener('pointercancel',()=>{drag=null});
 hero.addEventListener('shape',e=>morph(e.detail));
+hero.addEventListener('puff',()=>{if(!still){flap=Math.max(flap,.55);U.burst.value=Math.max(U.burst.value,.3);kick()}});
 hero.classList.add('live');hero.dataset.shape=now;hero.addEventListener('shape',e=>hero.dataset.shape=e.detail);
 if(hero.dataset.want)morph(hero.dataset.want);
 }
